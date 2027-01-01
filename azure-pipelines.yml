@@ -91,7 +91,7 @@ stages:
               releaseName: 'my-angular-app'
               # This dynamically injects the new Build ID tag into your values.yaml
               overrideValues: 'image.tag=$(tag)'
-              arguments: '--create-namespace'
+              arguments: '--create-namespace --wait'
                 
         # Automatic Helm Rollback if the deployment fails
         on:
